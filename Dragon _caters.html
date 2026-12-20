@@ -1,0 +1,144 @@
+# Dragon_caters
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dragon Caters</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5f2;--ink:#12251f;--jade:#12392f;--red:#b3261e;--gold:#e0a93b;--card:#ffffff;--line:#12251f;--muted:#4b5f58;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1a16;--ink:#eef3ef;--jade:#0a1f19;--card:#14281f;--line:#e0a93b;--muted:#a9bdb4}}
+:root[data-theme="dark"]{--bg:#0d1a16;--ink:#eef3ef;--jade:#0a1f19;--card:#14281f;--line:#e0a93b;--muted:#a9bdb4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.55}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--jade);color:#fff;border-bottom:4px solid var(--gold);display:flex;justify-content:space-between;align-items:center;padding:10px clamp(16px,5vw,48px)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;text-decoration:none;font-size:1.15rem}
+.logo{width:46px;height:46px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-size:26px;border:2px solid var(--gold)}
+nav{display:flex;gap:clamp(12px,3vw,28px)}
+nav a{text-decoration:none;font-weight:600;padding:6px 2px;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--gold)}
+.hero{background:var(--jade);color:#fff;text-align:center;padding:clamp(48px,10vw,110px) 20px clamp(56px,10vw,120px)}
+.hero h1{margin:0;font-size:clamp(2.8rem,13vw,8rem);line-height:.95;font-weight:800;letter-spacing:-.03em}
+.hero p{max-width:34ch;margin:20px auto 28px;font-size:1.15rem;color:#d4e2db}
+.btn{display:inline-block;background:var(--gold);color:#12251f;font-weight:800;padding:14px 26px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:800}
+.btn:hover{background:#f0bd55}
+.btn.red{background:var(--red);color:#fff}
+section{padding:clamp(40px,7vw,80px) clamp(16px,5vw,48px);max-width:1100px;margin:0 auto}
+h2{font-size:clamp(1.8rem,5vw,2.8rem);margin:0 0 8px;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0 0 28px;max-width:55ch}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.item{background:var(--card);border:3px solid var(--line);padding:18px 20px}
+.item h3{margin:0 0 6px;font-size:1.2rem;color:var(--red)}
+.item p{margin:0;color:var(--muted)}
+.combos{background:var(--jade);color:#fff;max-width:none}
+.combos .wrap{max-width:1100px;margin:0 auto}
+.combos .sub{color:#c3d6cd}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.combo{border:3px solid var(--gold);padding:22px;display:flex;flex-direction:column;gap:8px}
+.combo.big{background:var(--red);border-color:var(--red)}
+.combo h3{margin:0;font-size:1.4rem}
+.combo .price{font-size:2rem;font-weight:800;color:var(--gold)}
+.combo.big .price{color:#fff}
+.combo ul{margin:0;padding-left:1.1rem}
+.about{display:grid;gap:24px}
+@media(min-width:800px){.about{grid-template-columns:1.2fr 1fr}}
+.facts{border-left:6px solid var(--red);padding-left:20px;display:grid;gap:10px;align-content:start}
+.facts strong{font-size:1.6rem;display:block}
+form{display:grid;gap:14px;max-width:520px}
+label{font-weight:600;display:grid;gap:6px}
+input,textarea{font:inherit;padding:12px;border:3px solid var(--line);background:var(--card);color:var(--ink);border-radius:0}
+#ok{font-weight:600;color:var(--red);min-height:1.5em}
+footer{background:var(--jade);color:#c3d6cd;text-align:center;padding:24px}
+@media(max-width:520px){.brand span.t{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#home"><span class="logo" aria-hidden="true">🐉</span><span class="t">Dragon Caters</span></a>
+  <nav aria-label="Main">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="home">
+  <div class="hero">
+    <h1>Dragon Caters</h1>
+    <p>Hot, fresh food for weddings, offices and family gatherings.</p>
+    <a class="btn" href="#menu">See the menu</a>
+  </div>
+
+  <section id="menu">
+    <h2>Menu</h2>
+    <p class="sub">Every dish is cooked fresh on the day of your event.</p>
+    <div class="menu">
+      <div class="item"><h3>Starters</h3><p>Spring rolls, paneer tikka, vegetable dumplings, soup of the day.</p></div>
+      <div class="item"><h3>Main dishes</h3><p>Butter chicken, chilli garlic noodles, fried rice, dal, seasonal curries.</p></div>
+      <div class="item"><h3>Breads and rice</h3><p>Naan, roti, jeera rice, vegetable biryani.</p></div>
+      <div class="item"><h3>Desserts</h3><p>Gulab jamun, ice cream, fruit platter, chocolate pastry.</p></div>
+    </div>
+    <p style="margin-top:28px"><a class="btn red" href="https://share.google/M9kX5t4tcwDkwk6vn" target="_blank" rel="noopener">Open the full menu</a></p>
+  </section>
+
+  <div class="combos" id="combos">
+    <section class="wrap">
+      <h2>Combo offers</h2>
+      <p class="sub">Fixed prices per guest. Pick a combo and we handle the rest.</p>
+      <div class="cards">
+        <div class="combo"><h3>Office lunch</h3><div class="price">₹250</div>
+          <ul><li>1 starter</li><li>1 main dish</li><li>Rice or bread</li><li>1 dessert</li></ul></div>
+        <div class="combo big"><h3>Family feast</h3><div class="price">₹450</div>
+          <ul><li>2 starters</li><li>2 main dishes</li><li>Rice and bread</li><li>2 desserts</li></ul></div>
+        <div class="combo"><h3>Wedding banquet</h3><div class="price">₹750</div>
+          <ul><li>4 starters</li><li>4 main dishes</li><li>Biryani, rice and bread</li><li>Dessert counter</li></ul></div>
+      </div>
+      <p class="sub" style="margin-top:20px">Prices are examples. Contact us for a quote for your event.</p>
+    </section>
+  </div>
+
+  <section id="about">
+    <div class="about">
+      <div>
+        <h2>About us</h2>
+        <p>Dragon Caters cooks for events of every size, from 20 guests to 2,000. We plan the menu with you, deliver on time, and set up and serve at your venue.</p>
+        <p>Our kitchen uses fresh ingredients bought the same morning, and every event has a dedicated team lead you can call.</p>
+      </div>
+      <div class="facts">
+        <div><strong>20 to 2,000</strong>guests served per event</div>
+        <div><strong>On time</strong>delivery and setup included</div>
+        <div><strong>Custom menus</strong>vegetarian, vegan and Jain options</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="sub">Tell us the date, place and number of guests. We reply within one day.</p>
+    <form id="f">
+      <label>Name<input name="n" required autocomplete="name"></label>
+      <label>Phone or email<input name="c" required autocomplete="email"></label>
+      <label>Event details<textarea name="m" rows="4" required></textarea></label>
+      <button class="btn red" type="submit">Request a quote</button>
+      <div id="ok" role="status"></div>
+    </form>
+  </section>
+</main>
+
+<footer>© 2026 Dragon Caters</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  document.getElementById('ok').textContent='Thanks '+this.n.value+'. Your request is noted and we will contact you soon.';
+  this.reset();
+});
+</script>
+</body>
+</html>
